@@ -1,13 +1,3 @@
-body{
-    background: #012045;
-    background: linear-gradient(90deg, rgba(1, 32, 69, 1) 0%, rgba(0, 119, 138, 1) 50%, rgba(1, 241, 246, 1) 100%);
-    color: white;
-}
-
-nav{
-    background: black;
-}
-
 h1, ul{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
