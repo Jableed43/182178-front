@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herencia y unidades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Herencia y unidades</h1>
+
+    <h2>px contra rem</h2>
+    <p class="px">Este texto mide 24px: no se adapta al zoom.</p>
+    <p class="rem">Este texto mide 1.5rem: se adapta al tamaño base.</p>
+
+    <h2>El problema de em</h2>
+    <div class="caja">Nivel 1 (1.5em)
+        <div class="caja">Nivel 2 (1.5em del nivel 1)
+            <div class="caja">Nivel 3 (1.5em del nivel 2)</div>
+        </div>
+    </div>
+
+    <h2>Herencia</h2>
+    <div class="padre">
+        <p>El color y la tipografía pasan del padre a los hijos.</p>
+        <button class="btn">Este botón hereda el color</button>
+    </div>
+</body>
+</html>

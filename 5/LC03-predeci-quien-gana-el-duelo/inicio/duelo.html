@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duelo de especificidad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Duelo de especificidad</h1>
+
+    <p>1. Solo etiqueta: gana el verde (1 punto).</p>
+    <p class="nav-item">2. Etiqueta contra clase: gana el azul (10 puntos).</p>
+    <p class="nav-item" id="menu">3. Clase contra ID: gana el rojo (100 puntos).</p>
+    <p class="nav-item" id="menu" style="color: purple;">4. Estilo en línea: gana el violeta (1000 puntos).</p>
+</body>
+</html>

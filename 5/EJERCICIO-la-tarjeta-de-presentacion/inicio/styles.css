@@ -1,0 +1,32 @@
+/* ===== 1. El reset, siempre en la primera línea ===== */
+/* TODO (Live Coding): Escribí el reset con el selector universal */
+
+/* ===== 2. Selector de ETIQUETA: el body ===== */
+/* TODO (Live Coding): Con un selector de etiqueta, dale al body una fuente y un fondo suave */
+
+/* ===== 3. Selector de CLASE: la caja ===== */
+/* TODO (Live Coding): Con una clase, dale a .tarjeta fondo, border y border-radius de 8px */
+
+/* ===== 4. Selector DESCENDENTE: solo el h2 de adentro de la tarjeta ===== */
+/* TODO (Live Coding): Con .tarjeta h2, dale al nombre un tamaño grande y un color de acento */
+
+/* ===== 5. El duelo: esta regla está MÁS ABAJO y aun así pierde ===== */
+/* TODO (Live Coding): Agregá h2 { color: gray; } y contestá de qué color queda el nombre, y por qué */
+
+.rol {
+    color: #666;
+    margin-top: 0.25rem;
+}
+
+/* ===== 6. Desafío: el ID gana sobre cualquier clase ===== */
+/* TODO (Live Coding): Hacé que #destacado le gane a .rol usando solo el selector de ID */
+
+.btn-contacto {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #2b6cb0;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}

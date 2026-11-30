@@ -1,0 +1,32 @@
+/* TODO (Live Coding): Reset base: quitá márgenes y paddings y usá box-sizing: border-box en todos los elementos */
+
+/* Selector de etiqueta: afecta a todo el body */
+/* TODO (Live Coding): Con un selector de etiqueta, dale al body una fuente, un color de texto y un fondo suave */
+
+/* Selector de clase */
+/* TODO (Live Coding): Con una clase, dale a .tarjeta fondo blanco, borde de 2px y border-radius de 8px */
+
+/* Selector descendente: solo el h2 que está dentro de .tarjeta (0.0.1.1 puntos) */
+/* TODO (Live Coding): Con un selector descendente, dale al nombre un font-size grande y un color de acento */
+
+/* Duelo: el selector de etiqueta vale 1 punto, el descendente 11: este color pierde */
+h2 {
+    color: gray;
+}
+
+.rol {
+    color: #666;
+}
+
+/* El ID (100 puntos) le gana a cualquier clase */
+/* TODO (Live Coding): Hacé que #destacado gane el duelo de colores usando solo el selector de ID */
+
+.btn-contacto {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #2b6cb0;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}

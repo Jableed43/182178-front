@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Selector de etiqueta: afecta a todo el body */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    color: #333;
+    background-color: #eef2f7;
+    padding: 2rem;
+}
+
+/* Selector de clase */
+.tarjeta {
+    background-color: white;
+    border: 2px solid #2b6cb0;
+    border-radius: 8px;
+    padding: 1.5rem;
+    max-width: 320px;
+}
+
+/* Selector descendente: solo el h2 que está dentro de .tarjeta (0.0.1.1 puntos) */
+.tarjeta h2 {
+    font-size: 2rem;
+    color: #2b6cb0;
+}
+
+/* Duelo: el selector de etiqueta vale 1 punto, el descendente 11: este color pierde */
+h2 {
+    color: gray;
+}
+
+.rol {
+    color: #666;
+}
+
+/* El ID (100 puntos) le gana a cualquier clase */
+#destacado {
+    color: #c05621;
+    font-weight: bold;
+}
+
+.btn-contacto {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #2b6cb0;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}

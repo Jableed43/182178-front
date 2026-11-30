@@ -1,0 +1,40 @@
+html {
+    font-size: 16px; /* base del rem */
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 1rem;
+}
+
+/* px: absoluta e inflexible. Útil para bordes y sombras, no para tipografías */
+.px {
+    font-size: 24px;
+}
+
+/* rem: relativa al tamaño del html (1.5rem = 24px) */
+.rem {
+    font-size: 1.5rem;
+}
+
+/* em: relativa al tamaño de su caja padre inmediata, por eso se acumula */
+.caja {
+    font-size: 1.5em;
+    background-color: #e2e8f0;
+    padding: 0.25rem 0.5rem;
+    margin: 0.25rem 0;
+}
+
+/* Estas propiedades SÍ se heredan: color y font-family */
+.padre {
+    color: teal;
+    font-family: Georgia, serif;
+    border: 2px dashed #999;
+    padding: 1rem;
+}
+
+/* Los botones no heredan el color por defecto: inherit lo fuerza */
+.btn {
+    color: inherit;
+    padding: 0.5rem 1rem;
+}

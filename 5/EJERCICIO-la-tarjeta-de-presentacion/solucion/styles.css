@@ -1,0 +1,55 @@
+/* ===== 1. El reset, siempre en la primera línea ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== 2. Selector de ETIQUETA: el body ===== */
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    color: #333;
+    background-color: #eef2f7;
+    padding: 2rem;
+}
+
+/* ===== 3. Selector de CLASE: la caja ===== */
+.tarjeta {
+    background-color: white;
+    border: 2px solid #2b6cb0;
+    border-radius: 8px;
+    padding: 1.5rem;
+    max-width: 320px;
+}
+
+/* ===== 4. Selector DESCENDENTE: solo el h2 de adentro de la tarjeta ===== */
+.tarjeta h2 {
+    font-size: 2rem;
+    color: #2b6cb0;
+}
+
+/* ===== 5. El duelo: esta regla está MÁS ABAJO y aun así pierde ===== */
+h2 {
+    color: gray;
+}
+
+.rol {
+    color: #666;
+    margin-top: 0.25rem;
+}
+
+/* ===== 6. Desafío: el ID gana sobre cualquier clase ===== */
+#destacado {
+    color: #c05621;
+    font-weight: bold;
+}
+
+.btn-contacto {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: #2b6cb0;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}

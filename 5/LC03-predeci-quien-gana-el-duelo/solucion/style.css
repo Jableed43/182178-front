@@ -1,0 +1,19 @@
+/* Cuatro reglas para el mismo párrafo. Gana la de más puntos, no la última */
+
+/* Selector de etiqueta: 1 punto */
+p {
+    color: green;
+    font-family: Arial, sans-serif;
+}
+
+/* Selector de clase: 10 puntos */
+.nav-item {
+    color: blue;
+}
+
+/* Selector de ID: 100 puntos (se usa una sola vez por página) */
+#menu {
+    color: red;
+}
+
+/* El estilo en línea (atributo style) vale 1000: está en el HTML */
