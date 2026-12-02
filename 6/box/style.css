@@ -1,0 +1,12 @@
+h1{
+    padding: 11px;
+    background-color: rgb(170, 167, 168);
+    /* border necesita: grosor de linea, tipo de linea y color */
+    border: 2px solid red;
+}
+
+button{
+    padding: 10px;
+    background-color: #c8c8a4;
+    border: 3px solid green;
+}
