@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2c3e50;
+    padding: 1.5rem;
+}
+
+h1 {
+    margin-bottom: 0.5rem;
+}
+
+section {
+    border-top: 2px solid #ecf0f1;
+    padding: 1.5rem 0;
+}
+
+section h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.15rem;
+}
+
+section p {
+    margin-bottom: 1rem;
+    max-width: 65ch;
+}
+
+/* ---------- :hover y :active ---------- */
+
+.btn {
+    padding: 12px 24px;
+    margin-right: 10px;
+    background-color: #2d6cdf;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* La transition va en el estado NORMAL, no en el :hover.
+   Así el cambio es suave en los dos sentidos: al entrar y al salir. */
+/* TODO (Live Coding): Hacé que el botón cambie de color suavemente: transition de 0.3s con ease-in-out */
+
+/* :hover = el mouse está encima */
+/* TODO (Live Coding): Escribí el :hover del botón, con un azul más oscuro */
+
+/* :active = el instante exacto del clic, mientras el botón está apretado */
+/* TODO (Live Coding): Escribí el :active, para el instante del clic */
+
+/* El de al lado no tiene transition: el mismo cambio, pero de golpe. */
+.btn-brusco {
+    transition: none;
+}
+
+/* ---------- :focus ---------- */
+
+input {
+    padding: 10px;
+    border: 2px solid #bdc3c7;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+/* :focus = el elemento tiene el foco del teclado.
+   Nunca lo saques sin poner otra cosa en su lugar: es cómo se ubica
+   alguien que navega con Tab. */
+/* TODO (Live Coding): Marcá el input enfocado con un borde de color y una sombra, y hacelo suave con transition */
+
+label {
+    margin-right: 8px;
+}
+
+/* ---------- :nth-child() ---------- */
+
+.lista {
+    list-style: none;
+    max-width: 320px;
+    border: 1px solid #dfe4ea;
+}
+
+.lista li {
+    padding: 10px 14px;
+}
+
+/* even = pares, odd = impares. También acepta fórmulas: 3n, 5n+1... */
+/* TODO (Live Coding): Pintá las filas pares con :nth-child(even) para que la lista se lea mejor */
+
+/* ---------- GPU contra CPU ---------- */
+
+.pista {
+    position: relative;      /* el ancla del .movil-cpu */
+    height: 60px;
+    margin-bottom: 12px;
+    background-color: #f5f6fa;
+    border: 1px dashed #bdc3c7;
+}
+
+.movil {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 190px;
+    padding: 10px;
+    background-color: #9b59b6;
+    color: white;
+    text-align: center;
+    border-radius: 6px;
+    font-size: 0.85rem;
+}
+
+/* PESADA: animar left obliga a recalcular la geometría de la página en cada cuadro. */
+/* TODO (Live Coding): Mové la caja de arriba animando left, que es la forma PESADA */
+
+/* LIVIANA: transform no toca el layout, lo resuelve la placa de video. */
+/* TODO (Live Coding): Mové la caja de abajo lo mismo, pero con transform translateX: la forma LIVIANA */

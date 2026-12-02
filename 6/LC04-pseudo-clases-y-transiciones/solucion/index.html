@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pseudo-clases y transiciones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Pseudo-clases y transiciones</h1>
+    <p>Las pseudo-clases son <strong>estados</strong>: el elemento no cambió, cambió lo que el
+       usuario está haciendo con él.</p>
+
+    <!-- :hover, :active -->
+    <section>
+        <h2>:hover y :active</h2>
+        <p>Pasá el mouse por el botón, y después mantené apretado el clic.</p>
+        <button class="btn">Comprar</button>
+        <button class="btn btn-brusco">Comprar (sin transition)</button>
+    </section>
+
+    <!-- :focus -->
+    <section>
+        <h2>:focus</h2>
+        <p>Hacé clic en el campo, y después recorrelos con la tecla Tab. El
+           <code>:focus</code> es accesibilidad: es cómo sabe dónde está parado
+           alguien que navega sin mouse.</p>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" placeholder="Escribí acá">
+    </section>
+
+    <!-- :nth-child -->
+    <section>
+        <h2>:nth-child()</h2>
+        <p>Selecciona un hijo por su índice. Lo típico: pintar las filas alternas de una tabla
+           para que se lean mejor.</p>
+        <ul class="lista">
+            <li>Fila 1</li>
+            <li>Fila 2</li>
+            <li>Fila 3</li>
+            <li>Fila 4</li>
+            <li>Fila 5</li>
+            <li>Fila 6</li>
+        </ul>
+    </section>
+
+    <!-- GPU vs CPU -->
+    <section>
+        <h2>Rendimiento: GPU contra CPU</h2>
+        <p>Las dos cajas se mueven lo mismo al pasar el mouse. La de arriba anima
+           <code>left</code> y obliga al navegador a recalcular la geometría de la página
+           (reflow). La de abajo anima <code>transform</code>, que va directo a la placa de video.</p>
+        <div class="pista">
+            <div class="movil movil-cpu">animo left (CPU)</div>
+        </div>
+        <div class="pista">
+            <div class="movil movil-gpu">animo transform (GPU)</div>
+        </div>
+    </section>
+</body>
+</html>

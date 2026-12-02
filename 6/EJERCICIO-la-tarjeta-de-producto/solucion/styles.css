@@ -1,0 +1,85 @@
+/* ---------- 1. El reset, en la primera línea ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef1f5;
+    color: #2c3e50;
+    padding: 3rem;
+}
+
+/* ---------- 2. La tarjeta: el contenedor con position: relative ---------- */
+/* El position: relative no la mueve ni un pixel. Está para ser el ANCLA
+   de la etiqueta de descuento: sin él, se iría a la esquina de la página. */
+.tarjeta {
+    position: relative;
+    width: 250px;
+    background-color: #ffffff;
+    padding: 16px;
+    border: 1px solid #dfe4ea;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* La imagen ocupa todo el ancho disponible de la tarjeta.
+   El display: block le saca el espacio fantasma que deja debajo por ser inline. */
+.tarjeta img {
+    display: block;
+    width: 100%;
+    border-radius: 6px;
+}
+
+.titulo {
+    font-size: 1.1rem;
+    margin-top: 12px;
+}
+
+.precio {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #c0392b;
+    margin: 8px 0 14px;
+}
+
+/* ---------- 3. La etiqueta de descuento ---------- */
+/* absolute: sale del flujo y se ancla al primer padre con position (la .tarjeta). */
+.oferta {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #e74c3c;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    z-index: 2;        /* por encima de la imagen */
+}
+
+/* ---------- 4. El botón de compra ---------- */
+.boton-compra {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #2d6cdf;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* ---------- 5. Que escale al pasar el mouse ---------- */
+/* transform: scale() NO cambia el ancho físico del botón: no obliga al navegador
+   a recalcular el layout. Por eso se escala con transform y no con width. */
+.boton-compra {
+    transition: transform 0.2s;
+}
+
+.boton-compra:hover {
+    transform: scale(1.05);
+}

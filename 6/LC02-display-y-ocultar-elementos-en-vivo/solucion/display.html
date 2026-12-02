@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display: block, inline e inline-block</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>block: ocupa toda la fila</h2>
+    <div class="bloque">Soy un bloque de 300px</div>
+    <div class="bloque">Otro bloque: empiezo en una línea nueva</div>
+
+    <h2>inline: fluye dentro del texto</h2>
+    <p>
+        Un texto con una <span class="etiqueta">etiqueta</span> y otra
+        <span class="etiqueta">etiqueta</span> que no cortan la línea.
+    </p>
+
+    <h2>inline-block: lo mejor de ambos</h2>
+    <span class="boton">Uno</span>
+    <span class="boton">Dos</span>
+    <span class="boton">Tres</span>
+
+    <h2>Ocultar: none contra hidden</h2>
+    <div class="fila">
+        <span class="caja">A</span>
+        <span class="caja oculta-none">B (display: none)</span>
+        <span class="caja">C</span>
+    </div>
+    <div class="fila">
+        <span class="caja">A</span>
+        <span class="caja oculta-hidden">B (visibility: hidden)</span>
+        <span class="caja">C</span>
+    </div>
+</body>
+</html>

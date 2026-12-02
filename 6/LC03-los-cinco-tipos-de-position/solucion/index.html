@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Los cinco tipos de position</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Los cinco tipos de <code>position</code></h1>
+    <p>Un ejemplo por valor. El botón verde de la esquina es el <code>fixed</code>.</p>
+
+    <!-- 1. STATIC -->
+    <article>
+        <h2>1. static (el valor por defecto)</h2>
+        <p>El flujo normal: una caja debajo de la otra, en el orden del HTML.
+           No responde a <code>top</code>, <code>bottom</code>, <code>left</code> ni <code>right</code>.</p>
+        <div class="caja">Caja 1</div>
+        <div class="caja gris">Caja 2</div>
+    </article>
+
+    <!-- 2. RELATIVE -->
+    <article>
+        <h2>2. relative: un paso al costado</h2>
+        <p>Se mueve respecto de donde estaba, pero <strong>su espacio original queda reservado</strong>:
+           las vecinas no se corren. Mirá el hueco que deja.</p>
+        <div class="caja">Caja 1</div>
+        <div class="caja relativa">Caja 2<br>(relative)</div>
+        <div class="caja">Caja 3</div>
+    </article>
+
+    <!-- 3. ABSOLUTE -->
+    <article>
+        <h2>3. absolute: sale del flujo</h2>
+        <p>Deja de ocupar espacio y se posiciona respecto del primer ancestro con
+           <code>position</code> distinto de <code>static</code>. Si no encuentra ninguno,
+           se ancla a la página entera.</p>
+        <div class="padre">
+            Contenedor padre (position: relative)
+            <div class="caja absoluta">Hijo<br>absolute</div>
+        </div>
+    </article>
+
+    <!-- 4. FIXED -->
+    <article>
+        <h2>4. fixed: pegado a la ventana</h2>
+        <p>Queda fijo respecto de la ventana del navegador: el scroll no lo mueve.
+           Es la barra de navegación permanente o el botón flotante de contacto.</p>
+        <div class="relleno">Hacé scroll: el botón verde de abajo a la derecha no se mueve</div>
+    </article>
+
+    <!-- 5. STICKY -->
+    <article>
+        <h2>5. sticky: el imán</h2>
+        <p>Se comporta como una caja normal hasta llegar al límite que le marcaste
+           (acá <code>top: 0</code>) y ahí se pega mientras seguís bajando.</p>
+        <div class="zona-scroll">
+            <div class="relleno">Contenido de arriba...</div>
+            <h3 class="encabezado-sticky">Soy un encabezado sticky: miráme pegarme arriba</h3>
+            <div class="relleno alto">Contenido de abajo, largo, para que haya scroll...</div>
+        </div>
+    </article>
+
+    <!-- El botón fixed: vive fuera de todo, pegado a la ventana -->
+    <a href="#" class="boton-flotante" title="Contacto">&#9742;</a>
+</body>
+</html>

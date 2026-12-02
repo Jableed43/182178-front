@@ -1,0 +1,90 @@
+/* El reset profesional. Va en la línea 1 del CSS, siempre.
+   Sin el box-sizing, cada padding y cada borde que agregues hace crecer la caja. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    padding-bottom: 3rem;
+}
+
+header {
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* ---------- content-box contra border-box ---------- */
+
+.comparacion {
+    padding: 2rem;
+    text-align: center;
+}
+
+/* Las dos cajas comparten TODO: mismo width, mismo padding, mismo borde. */
+.caja {
+    width: 300px;
+    height: 300px;
+    background-color: #ffffff;
+    padding: 40px;
+    border: 10px solid #2ecc71;
+    border-radius: 8px;
+    display: inline-block;   /* para verlas lado a lado, sin Flexbox */
+    vertical-align: top;
+    margin: 1rem;
+}
+
+/* content-box: el width mide solo el contenido.
+   Ancho real = 300 + 40 + 40 (padding) + 10 + 10 (borde) = 400px */
+.caja-content {
+    box-sizing: content-box;
+}
+
+/* border-box: el width incluye el padding y el borde.
+   Ancho real = 300px. Lo que le pediste es lo que mide. */
+.caja-border {
+    box-sizing: border-box;
+}
+
+/* ---------- Una caja por capa ---------- */
+
+.espaciados {
+    text-align: center;
+}
+
+/* margin: espacio EXTERNO. Siempre transparente: se ve el fondo de la página. */
+.caja-margin {
+    width: 340px;
+    background-color: #e74c3c;
+    color: white;
+    padding: 1rem;
+    margin: 60px auto;       /* el auto es lo que la centra */
+    border: 2px dashed #333;
+}
+
+/* padding: espacio INTERNO. Toma el background-color de la caja. */
+.caja-padding {
+    width: 340px;
+    background-color: #f1c40f;
+    color: #333;
+    margin: 20px auto;
+    border: 2px solid #333;
+    padding: 60px;
+}
+
+/* border: la línea visible. Vive entre el padding y el margin. */
+.caja-border-grueso {
+    width: 340px;
+    background-color: #9b59b6;
+    color: white;
+    padding: 1rem;
+    margin: 20px auto;
+    border: 10px solid #8e44ad;   /* probá: dashed, dotted, double, groove */
+}

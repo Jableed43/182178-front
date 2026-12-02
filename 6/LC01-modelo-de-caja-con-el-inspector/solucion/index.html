@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de caja con el inspector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Modelo de caja: content, padding, border y margin</h1>
+    </header>
+
+    <!-- Las dos cajas tienen el MISMO width, el mismo padding y el mismo borde.
+         La diferencia es el box-sizing. Miralas con F12 -> Elements. -->
+    <section class="comparacion">
+        <div class="caja caja-content">
+            <h2>content-box</h2>
+            <p>El <code>width</code> mide solo el contenido.</p>
+            <p>Al agregarle padding y borde, la caja <strong>crece</strong>.</p>
+        </div>
+
+        <div class="caja caja-border">
+            <h2>border-box</h2>
+            <p>El <code>width</code> incluye el padding y el borde.</p>
+            <p>La caja <strong>no crece</strong>: mide lo que le pediste.</p>
+        </div>
+    </section>
+
+    <!-- Una caja por capa, para ver qué hace cada una por separado. -->
+    <section class="espaciados">
+        <div class="caja-margin">margin: empuja a las vecinas (transparente)</div>
+        <div class="caja-padding">padding: empuja el contenido hacia adentro</div>
+        <div class="caja-border-grueso">border: la línea visible que rodea la caja</div>
+    </section>
+</body>
+</html>

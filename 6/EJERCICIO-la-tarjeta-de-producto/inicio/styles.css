@@ -1,0 +1,56 @@
+/* ---------- 1. El reset, en la primera línea ---------- */
+/* TODO (Live Coding): Escribí el reset con el selector universal: margin 0, padding 0 y box-sizing border-box */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef1f5;
+    color: #2c3e50;
+    padding: 3rem;
+}
+
+/* ---------- 2. La tarjeta: el contenedor con position: relative ---------- */
+/* El position: relative no la mueve ni un pixel. Está para ser el ANCLA
+   de la etiqueta de descuento: sin él, se iría a la esquina de la página. */
+/* TODO (Live Coding): Dale a .tarjeta position relative, 250px de ancho, fondo blanco, padding, border y border-radius */
+
+/* La imagen ocupa todo el ancho disponible de la tarjeta.
+   El display: block le saca el espacio fantasma que deja debajo por ser inline. */
+.tarjeta img {
+    display: block;
+    width: 100%;
+    border-radius: 6px;
+}
+
+.titulo {
+    font-size: 1.1rem;
+    margin-top: 12px;
+}
+
+.precio {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #c0392b;
+    margin: 8px 0 14px;
+}
+
+/* ---------- 3. La etiqueta de descuento ---------- */
+/* absolute: sale del flujo y se ancla al primer padre con position (la .tarjeta). */
+/* TODO (Live Coding): Llevá la etiqueta de descuento a la esquina superior derecha de la tarjeta: absolute, top 10px y right 10px */
+
+/* ---------- 4. El botón de compra ---------- */
+.boton-compra {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: #2d6cdf;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* ---------- 5. Que escale al pasar el mouse ---------- */
+/* transform: scale() NO cambia el ancho físico del botón: no obliga al navegador
+   a recalcular el layout. Por eso se escala con transform y no con width. */
+/* TODO (Live Coding): Hacé que el botón escale a 1.05 con el mouse encima, usando transform, y que el cambio sea suave con una transition de 0.2s */

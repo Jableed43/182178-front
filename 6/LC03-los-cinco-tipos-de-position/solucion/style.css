@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2c3e50;
+    padding: 1.5rem;
+}
+
+h1 {
+    margin-bottom: 0.5rem;
+}
+
+article {
+    border-bottom: 2px solid #ecf0f1;
+    padding: 1.5rem 0;
+}
+
+article h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.15rem;
+}
+
+article p {
+    margin-bottom: 1rem;
+    max-width: 60ch;
+}
+
+/* La caja de siempre. Sin Flexbox: el texto se centra con text-align y padding. */
+.caja {
+    width: 130px;
+    height: 90px;
+    margin: 10px;
+    padding: 12px;
+    background-color: #3498db;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.gris {
+    background-color: #95a5a6;
+}
+
+/* ---------- 2. relative ---------- */
+/* Se mueve respecto de su posición original y DEJA SU HUECO:
+   por eso la Caja 3 no sube. */
+.relativa {
+    position: relative;
+    top: 40px;    /* probá cambiar estos dos números */
+    left: 40px;
+    background-color: #e74c3c;
+    border: 3px solid #c0392b;
+}
+
+/* ---------- 3. absolute ---------- */
+/* El padre es el ANCLA. Sin su position: relative, el hijo se va
+   a buscar un ancestro posicionado más arriba y termina en la página entera. */
+.padre {
+    position: relative;      /* sacale esta línea y mirá a dónde se va el hijo */
+    width: 420px;
+    height: 240px;
+    margin: 20px 0;
+    padding: 10px;
+    background-color: #f1f1f1;
+    border: 3px dashed #bdc3c7;
+}
+
+.absoluta {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    margin: 0;               /* el margin de .caja correría la esquina 10px más */
+    background-color: #f1c40f;
+    color: #2c3e50;
+}
+
+/* ---------- 4. fixed ---------- */
+/* Respecto de la ventana, no de la página: el scroll no lo toca. */
+.boton-flotante {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #27ae60;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 60px;       /* centra el ícono en vertical, sin Flexbox */
+    font-size: 1.6rem;
+    text-decoration: none;
+    z-index: 1000;           /* z-index solo funciona si hay position */
+}
+
+/* ---------- 5. sticky ---------- */
+.zona-scroll {
+    background-color: #ecf0f1;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Normal hasta tocar el top: 0, y ahí se pega. */
+.encabezado-sticky {
+    position: sticky;
+    top: 0;                  /* el límite donde se pega */
+    background-color: #9b59b6;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 5px;
+    z-index: 100;
+}
+
+.relleno {
+    height: 320px;
+    margin: 10px 0;
+    padding: 1rem;
+    border: 1px dashed #bdc3c7;
+    color: #7f8c8d;
+}
+
+.alto {
+    height: 700px;
+}

@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 1rem;
+}
+
+h2 {
+    margin: 1rem 0 0.5rem;
+    font-size: 1.1rem;
+}
+
+/* block: acepta width, height, margin y padding en todas las direcciones */
+/* TODO (Live Coding): Escribí la regla .bloque: display block, 300px de ancho, fondo celeste, padding y margen inferior */
+
+/* inline: width y height se ignoran; el margin y el padding vertical no empujan */
+.etiqueta {
+    display: inline;
+    background-color: gold;
+    padding: 2px 8px;
+    width: 200px; /* se ignora */
+}
+
+/* inline-block: no rompe la línea pero acepta width, height y margin */
+/* TODO (Live Coding): Escribí la regla .boton con display inline-block, un ancho, una altura y un color de fondo */
+
+.caja {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: seagreen;
+    color: white;
+}
+
+/* none: desaparece y los vecinos ocupan su lugar */
+/* TODO (Live Coding): Hacé que .oculta-none desaparezca con display none y .oculta-hidden se vuelva invisible con visibility hidden */

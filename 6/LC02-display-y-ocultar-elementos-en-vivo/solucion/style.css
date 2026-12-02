@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 1rem;
+}
+
+h2 {
+    margin: 1rem 0 0.5rem;
+    font-size: 1.1rem;
+}
+
+/* block: acepta width, height, margin y padding en todas las direcciones */
+.bloque {
+    display: block;
+    width: 300px;
+    background-color: lightblue;
+    padding: 12px;
+    margin-bottom: 8px;
+}
+
+/* inline: width y height se ignoran; el margin y el padding vertical no empujan */
+.etiqueta {
+    display: inline;
+    background-color: gold;
+    padding: 2px 8px;
+    width: 200px; /* se ignora */
+}
+
+/* inline-block: no rompe la línea pero acepta width, height y margin */
+.boton {
+    display: inline-block;
+    width: 90px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    background-color: royalblue;
+    color: white;
+    margin-right: 6px;
+}
+
+.caja {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: seagreen;
+    color: white;
+}
+
+/* none: desaparece y los vecinos ocupan su lugar */
+.oculta-none {
+    display: none;
+}
+
+.oculta-hidden {
+    visibility: hidden;
+}

@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #2c3e50;
+    padding: 1.5rem;
+}
+
+h1 {
+    margin-bottom: 0.5rem;
+}
+
+article {
+    border-bottom: 2px solid #ecf0f1;
+    padding: 1.5rem 0;
+}
+
+article h2 {
+    margin-bottom: 0.5rem;
+    font-size: 1.15rem;
+}
+
+article p {
+    margin-bottom: 1rem;
+    max-width: 60ch;
+}
+
+/* La caja de siempre. Sin Flexbox: el texto se centra con text-align y padding. */
+.caja {
+    width: 130px;
+    height: 90px;
+    margin: 10px;
+    padding: 12px;
+    background-color: #3498db;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.gris {
+    background-color: #95a5a6;
+}
+
+/* ---------- 2. relative ---------- */
+/* Se mueve respecto de su posición original y DEJA SU HUECO:
+   por eso la Caja 3 no sube. */
+/* TODO (Live Coding): Hacé que .relativa se corra 40px hacia abajo y 40px hacia la derecha, sin que las vecinas se muevan */
+
+/* ---------- 3. absolute ---------- */
+/* El padre es el ANCLA. Sin su position: relative, el hijo se va
+   a buscar un ancestro posicionado más arriba y termina en la página entera. */
+/* TODO (Live Coding): Convertí a .padre en el ancla del hijo absoluto, y llevá al hijo a la esquina inferior derecha del padre */
+
+/* ---------- 4. fixed ---------- */
+/* Respecto de la ventana, no de la página: el scroll no lo toca. */
+/* TODO (Live Coding): Pegá el botón flotante a 20px del borde inferior y derecho de la ventana */
+
+/* ---------- 5. sticky ---------- */
+.zona-scroll {
+    background-color: #ecf0f1;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Normal hasta tocar el top: 0, y ahí se pega. */
+/* TODO (Live Coding): Hacé que el encabezado se pegue al borde superior cuando el scroll lo alcanza */
+
+.relleno {
+    height: 320px;
+    margin: 10px 0;
+    padding: 1rem;
+    border: 1px dashed #bdc3c7;
+    color: #7f8c8d;
+}
+
+.alto {
+    height: 700px;
+}
