@@ -1,8 +1,26 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
 h1{
     padding: 11px;
     background-color: rgb(170, 167, 168);
     /* border necesita: grosor de linea, tipo de linea y color */
     border: 2px solid red;
+    color: red;
+}
+
+h1 span{
+    color: beige;
+    font-style: italic;
+    font-family: math;
+    text-decoration: underline;
+}
+
+.img-container img{
+    width: 100%;
 }
 
 button{
