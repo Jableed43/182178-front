@@ -1,17 +1,46 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-.flex-container{
+.flex-container {
     display: flex;
     background-color: rgb(167, 144, 53);
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    row-gap: 30px;
+    column-gap: 50px;
+    padding: 30px;
 }
 
-.flex-item{
+.flex-item {
     background-color: rgb(75, 159, 159);
     padding: 20px;
     margin: 30px;
     border: solid black 2px;
+    text-align: center;
+}
+
+
+.flex-container-2 {
+    display: flex;
+    background-color: rgb(135, 167, 53);
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+}
+
+.flex-item-2 {
+    background-color: rgb(148, 75, 159);
+    padding: 20px;
+    border: solid black 2px;
+    text-align: center;
+}
+
+.item-especial {
+ align-self: flex-end; /* se alinea distinto al resto */
+ order: -1; /* se ve primero aunque esté último en el HTML */
 }
