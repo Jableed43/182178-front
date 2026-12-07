@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 9 - order</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <a class="volver" href="../index.html">&larr; Volver al índice</a>
+        <h1>Tema 9: order</h1>
+    </header>
+
+    <main>
+        <p class="nota">
+            Cambia el orden visual de los items <strong>sin tocar el HTML</strong>. El valor por
+            defecto de todos los items es <code>0</code>; se ordenan de menor a mayor.
+        </p>
+
+        <div class="demo-row">
+            <div class="demo-label">HTML en orden 1, 2, 3, 4 — visualmente sale 4, 2, 3, 1</div>
+            <div class="flex-container">
+                <div class="flex-item order-1">1 (order: 2)</div>
+                <div class="flex-item order-2">2 (order: -1)</div>
+                <div class="flex-item order-3">3 (order: 1)</div>
+                <div class="flex-item order-4">4 (order: -2)</div>
+            </div>
+        </div>
+
+        <p class="nota">
+            Ojo con accesibilidad: <code>order</code> cambia lo visual pero no el orden real del
+            DOM, así que lectores de pantalla y navegación por teclado (Tab) siguen el HTML
+            original.
+        </p>
+    </main>
+
+</body>
+
+</html>

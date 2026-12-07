@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 7 - flex: x (shorthand)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <a class="volver" href="../index.html">&larr; Volver al índice</a>
+        <h1>Tema 7: La propiedad flex (shorthand)</h1>
+    </header>
+
+    <main>
+        <p class="nota">
+            <code>flex</code> es el shorthand de <code>flex-grow flex-shrink flex-basis</code>.
+            En la práctica se usa mucho más que las tres propiedades por separado.
+        </p>
+
+        <div class="demo-row">
+            <div class="demo-label">flex: 1 en los tres items (equivale a 1 1 0%) — reparto igual</div>
+            <div class="flex-container">
+                <div class="flex-item flex-1">1</div>
+                <div class="flex-item flex-1">2</div>
+                <div class="flex-item flex-1">3</div>
+            </div>
+        </div>
+
+        <div class="demo-row">
+            <div class="demo-label">flex: 1 / flex: 2 / flex: 1 — reparto proporcional</div>
+            <div class="flex-container">
+                <div class="flex-item flex-1">1</div>
+                <div class="flex-item flex-2">2</div>
+                <div class="flex-item flex-1">3</div>
+            </div>
+        </div>
+
+        <div class="demo-row">
+            <div class="demo-label">flex: none (no crece ni se achica) vs flex: 1</div>
+            <div class="flex-container">
+                <div class="flex-item flex-none">none</div>
+                <div class="flex-item flex-1">flex: 1</div>
+            </div>
+        </div>
+
+        <p class="nota">
+            Regla práctica para dar en clase: <code>flex: 1</code> = "ocupá una parte igual del
+            espacio disponible junto a tus hermanos". <code>flex: none</code> = "quedate con tu
+            tamaño natural, no negocies".
+        </p>
+    </main>
+
+</body>
+
+</html>

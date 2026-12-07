@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    padding: 20px;
+}
+
+.ayuda {
+    color: #666;
+}
+
+/* ==========================================================
+   ACTIVIDAD: completá esta clase para armar el navbar.
+   Revisá consigna.md para los 7 puntos a cumplir.
+   Pistas de propiedades a usar (no todas van acá, algunas
+   van en las clases de más abajo): display, justify-content,
+   align-items, gap, flex-wrap.
+========================================================== */
+.navbar {
+    background-color: #1e1e2f;
+    padding: 16px 24px;
+    min-height: 90px;
+
+    /* TODO: display */
+    /* TODO: justify-content */
+    /* TODO: align-items */
+    /* TODO: gap */
+    /* TODO: flex-wrap */
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* ==========================================================
+   .nav-links es un flex container aparte, adentro del navbar.
+   Necesita display: flex también para poder alinear sus
+   propios links y para que .buscar pueda crecer con flex-grow.
+========================================================== */
+.nav-links {
+    /* TODO: display */
+    /* TODO: align-items */
+    /* TODO: gap */
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 4px;
+}
+
+.buscar {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    padding-left: 12px !important;
+
+    /* TODO: hacer que este item crezca y ocupe el espacio libre
+       dentro de .nav-links (flex-grow o flex) */
+}
+
+.btn-contacto {
+    background-color: #ff5a5f;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+
+    /* TODO: order -> que aparezca primero pese a estar último en el HTML */
+    /* TODO: align-self -> que se despegue del resto (ej: flex-end) */
+}

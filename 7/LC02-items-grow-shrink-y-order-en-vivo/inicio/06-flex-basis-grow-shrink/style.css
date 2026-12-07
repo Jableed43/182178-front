@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+}
+
+.page-header {
+    background-color: #222;
+    color: white;
+    padding: 24px 20px;
+}
+
+.page-header .volver {
+    color: #ffd766;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+h3 {
+    margin: 16px 0 8px;
+}
+
+.nota {
+    background-color: #fff8e1;
+    border-left: 4px solid goldenrod;
+    padding: 10px 14px;
+    margin: 12px 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.nota code {
+    background-color: rgba(0, 0, 0, 0.08);
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-family: "Courier New", monospace;
+}
+
+.demo-row {
+    margin: 16px 0;
+}
+
+.demo-label {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    background-color: #333;
+    color: #0f0;
+    padding: 4px 10px;
+    display: inline-block;
+    border-radius: 4px 4px 0 0;
+}
+
+.flex-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background-color: goldenrod;
+    border: solid black;
+}
+
+.flex-item {
+    background-color: green;
+    color: white;
+    border: solid black;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    font-size: 24px;
+}
+
+
+/* =========================================================
+   TEMA 6: flex-basis / flex-grow / flex-shrink
+========================================================= */
+
+.fb-basis {
+    flex-basis: 200px;
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+.fg-0 {
+    flex-basis: 0;
+    flex-grow: 0;
+}
+
+.fg-1 {
+    flex-basis: 0;
+    flex-grow: 1;
+}
+
+.fg-2 {
+    flex-basis: 0;
+    flex-grow: 2;
+}
+
+.fs-container {
+    width: 650px;
+    gap: 10px;
+}
+
+.fs-0 {
+    flex-basis: 250px;
+    flex-shrink: 0;
+}
+
+.fs-1 {
+    flex-basis: 250px;
+    flex-shrink: 1;
+}
+
+.fs-3 {
+    flex-basis: 250px;
+    flex-shrink: 3;
+}

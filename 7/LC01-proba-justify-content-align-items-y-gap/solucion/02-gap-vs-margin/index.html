@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 2 - Gap vs Margin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <a class="volver" href="../index.html">&larr; Volver al índice</a>
+        <h1>Tema 2: Gap vs Margin</h1>
+    </header>
+
+    <main>
+        <p class="nota">
+            <code>gap</code> separa únicamente el espacio <strong>entre</strong> items, nunca agrega
+            espacio en los bordes del contenedor. <code>margin</code> en cambio se aplica a cada item
+            individualmente, así que también empuja el primer y el último elemento contra el borde.
+        </p>
+
+        <div class="demo-row">
+            <div class="demo-label">gap: 20px (sin margin)</div>
+            <div class="flex-container gap-demo">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </div>
+
+        <div class="demo-row">
+            <div class="demo-label">margin: 0 20px en cada item (gap: 0)</div>
+            <div class="flex-container margin-demo">
+                <div class="flex-item item-margin">1</div>
+                <div class="flex-item item-margin">2</div>
+                <div class="flex-item item-margin">3</div>
+            </div>
+        </div>
+
+        <p class="nota">
+            Notá el espacio extra a la izquierda del "1" y a la derecha del "3" en el segundo
+            ejemplo: eso es lo que <code>gap</code> evita. Además, si el contenedor hace
+            <code>wrap</code>, <code>gap</code> también separa las filas de forma prolija;
+            con <code>margin</code> hay que calcularlo a mano y suele generar espacios dobles.
+        </p>
+    </main>
+
+</body>
+
+</html>

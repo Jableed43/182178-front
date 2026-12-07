@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 3 - justify-content</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <a class="volver" href="../index.html">&larr; Volver al índice</a>
+        <h1>Tema 3: justify-content — Eje Principal</h1>
+    </header>
+
+    <main>
+        <p class="nota">
+            Distribuye los items a lo largo del <strong>eje principal</strong>. Con
+            <code>flex-direction: row</code> (default) el eje principal es horizontal.
+        </p>
+
+        <div class="demo-row">
+            <div class="demo-label">justify-content: flex-start (default)</div>
+            <div class="flex-container jc-start">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </div>
+
+        <div class="demo-row">
+            <div class="demo-label">justify-content: flex-end</div>
+            <div class="flex-container jc-end">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </div>
+
+        <div class="demo-row">
+            <div class="demo-label">justify-content: center</div>
+            <div class="flex-container jc-center">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </div>
+
+        <div class="demo-row">
+            <div class="demo-label">justify-content: space-between</div>
+            <div class="flex-container jc-between">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </div>
+
+        <div class="demo-row">
+            <div class="demo-label">justify-content: space-around</div>
+            <div class="flex-container jc-around">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </div>
+
+        <div class="demo-row">
+            <div class="demo-label">justify-content: space-evenly</div>
+            <div class="flex-container jc-evenly">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </div>
+
+        <p class="nota">
+            Diferencia clave <code>around</code> vs <code>evenly</code>: en <code>space-around</code>
+            cada item tiene el mismo espacio a su alrededor (por eso el hueco entre items se ve
+            el doble que el de los bordes). En <code>space-evenly</code> todos los huecos —incluidos
+            los bordes— son exactamente iguales.
+        </p>
+    </main>
+
+</body>
+
+</html>

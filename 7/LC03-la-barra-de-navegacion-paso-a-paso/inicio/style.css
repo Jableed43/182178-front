@@ -1,0 +1,69 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    padding: 20px;
+}
+
+.ayuda {
+    color: #666;
+}
+
+/* ==========================================================
+   .navbar es el contenedor flex principal: reparte el logo,
+   el grupo de enlaces y el botón de contacto.
+========================================================== */
+.navbar {
+    background-color: #1e1e2f;
+    padding: 16px 24px;
+    min-height: 90px;
+    /* TODO (Live Coding): Convertí .navbar en contenedor flex y distribuí los tres bloques: display, justify-content: space-between y align-items: center */
+    /* TODO (Live Coding): Separá los tres bloques con gap: 2rem (nada de margin) y agregá flex-wrap: wrap para que en pantalla angosta pase a dos filas */
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* ==========================================================
+   .nav-links es un segundo contenedor flex, adentro del
+   primero: necesita su propio display: flex para alinear sus
+   enlaces y para que .buscar pueda crecer.
+========================================================== */
+.nav-links {
+    /* TODO (Live Coding): Convertí .nav-links en contenedor flex con align-items: center y gap: 1.5rem; sumale flex: 1 y min-width: 260px para que tome el espacio del medio sin aplastarse */
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 4px;
+    white-space: nowrap;
+}
+
+.buscar {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    padding-left: 12px !important;
+    /* TODO (Live Coding): Hacé que .buscar crezca y se coma el espacio libre del grupo de enlaces, como una barra de búsqueda: flex-grow: 1 */
+}
+
+.btn-contacto {
+    background-color: #ff5a5f;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: bold;
+    white-space: nowrap;
+    /* TODO (Live Coding): El botón está último en el HTML: llevalo al principio con order: -1 y despegalo del resto con align-self: flex-end */
+}

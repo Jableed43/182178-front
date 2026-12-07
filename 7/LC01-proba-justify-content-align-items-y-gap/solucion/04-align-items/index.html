@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tema 4 - align-items</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <a class="volver" href="../index.html">&larr; Volver al índice</a>
+        <h1>Tema 4: align-items — Eje Secundario</h1>
+    </header>
+
+    <main>
+        <p class="nota">
+            Distribuye los items a lo largo del <strong>eje secundario (cross axis)</strong>. Con
+            <code>flex-direction: row</code> el eje secundario es vertical, por eso estos ejemplos
+            usan un contenedor más alto.
+        </p>
+
+        <div class="demo-row">
+            <div class="demo-label">align-items: stretch (default)</div>
+            <div class="flex-container ai-demo ai-stretch">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </div>
+
+        <div class="demo-row">
+            <div class="demo-label">align-items: flex-start</div>
+            <div class="flex-container ai-demo ai-start">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </div>
+
+        <div class="demo-row">
+            <div class="demo-label">align-items: flex-end</div>
+            <div class="flex-container ai-demo ai-end">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </div>
+
+        <div class="demo-row">
+            <div class="demo-label">align-items: center</div>
+            <div class="flex-container ai-demo ai-center">
+                <div class="flex-item">1</div>
+                <div class="flex-item">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </div>
+
+        <div class="demo-row">
+            <div class="demo-label">align-items: baseline (items con distinto padding-top)</div>
+            <div class="flex-container ai-demo ai-baseline">
+                <div class="flex-item">1</div>
+                <div class="flex-item item-padded">2</div>
+                <div class="flex-item">3</div>
+            </div>
+        </div>
+
+        <p class="nota">
+            <code>stretch</code> es el único valor que hace que los items ocupen todo el alto del
+            contenedor cuando no tienen un alto propio definido. <code>baseline</code> alinea los
+            items según la línea base del texto, no según su borde: se nota cuando los items tienen
+            paddings distintos.
+        </p>
+    </main>
+
+</body>
+
+</html>
