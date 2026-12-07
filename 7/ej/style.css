@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.flex-container{
+    display: flex;
+    background-color: rgb(167, 144, 53);
+}
+
+.flex-item{
+    background-color: rgb(75, 159, 159);
+    padding: 20px;
+    margin: 30px;
+    border: solid black 2px;
+}
