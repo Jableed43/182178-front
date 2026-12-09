@@ -58,6 +58,20 @@ body {
   color: #2b2d42;
 }
 
+@media (orientation: landscape) {
+  body{
+    background-color: rgb(164, 32, 184);
+  }
+}
+
+@media (min-width: 586px){
+  body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #adb9cd;
+  }
+}
+
+
 /* 2. LLEGÓ LA TABLET (768px o más ancho) */
 @media screen and (min-width: 768px) {
   .contenedor {
