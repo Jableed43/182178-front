@@ -1,0 +1,74 @@
+/* ============================================
+   04 - UNIDADES FLUIDAS Y CLAMP()
+   ============================================ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #222;
+  background: #f4f4f4;
+}
+
+.hero {
+  background: #2b2d42;
+  color: white;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+/* TODO (Live Coding): Tipografía fluida en .titulo-fluido: font-size: clamp(1.5rem, 5vw, 3rem) — piso, ideal elastico y techo. Despues movele los tres numeros y buscá el limite */
+
+main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.tarjeta {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.tarjeta h2 {
+  margin-bottom: 0.75rem;
+  color: #2b2d42;
+}
+
+/* TODO (Live Coding): Las tres unidades relativas: width: 90% (relativo al padre), width: 50vw (al ancho de la ventana) y height: 30vh (al alto de la ventana) */
+
+.texto-clamp {
+  font-size: clamp(1.5rem, 5vw, 3rem);
+  font-weight: bold;
+  color: #2b2d42;
+}
+
+code {
+  background: #eee;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.volver-indice a {
+  color: #ffd166;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
