@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 1.5rem;
+    background-color: #f4f6fa;
+}
+
+h1 {
+    font-size: 1.1rem;
+    margin: 1rem 0;
+}
+
+.galeria {
+    display: flex;
+    gap: 1.5rem;
+    padding: 1rem 0;
+}
+
+.tarjeta {
+    flex: 1;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+
+    /* La transición va en el estado base, nunca en el hover */
+    transition: all 0.3s ease;
+}
+
+/* Efecto ascensor: se eleva y proyecta una sombra más profunda */
+.tarjeta:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 14px 24px rgba(0, 0, 0, 0.3);
+}
+
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 8px solid #d9dde8;
+    border-top-color: royalblue;
+    border-radius: 50%;
+    animation: girar 1s linear infinite;
+}
+
+/* El guion de la película: una vuelta completa */
+@keyframes girar {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}

@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 1.5rem;
+    background-color: #f4f6fa;
+}
+
+h1 {
+    font-size: 1.1rem;
+    margin: 1rem 0;
+}
+
+.galeria {
+    display: flex;
+    gap: 1.5rem;
+    padding: 1rem 0;
+}
+
+.tarjeta {
+    flex: 1;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+
+    /* La transición va en el estado base, nunca en el hover */
+/* TODO (Live Coding): Suavizá todos los cambios de la tarjeta en 0.3 segundos con la curva ease */
+}
+
+/* Efecto ascensor: se eleva y proyecta una sombra más profunda */
+/* TODO (Live Coding): Escribí el hover: elevá la tarjeta con translateY y profundizá la sombra con box-shadow */
+
+.spinner {
+    width: 60px;
+    height: 60px;
+    border: 8px solid #d9dde8;
+    border-top-color: royalblue;
+    border-radius: 50%;
+/* TODO (Live Coding): Aplicá la animación girar de 1 segundo, linear e infinite */
+}
+
+/* El guion de la película: una vuelta completa */
+/* TODO (Live Coding): Escribí los @keyframes girar: de rotate(0deg) a rotate(360deg) */

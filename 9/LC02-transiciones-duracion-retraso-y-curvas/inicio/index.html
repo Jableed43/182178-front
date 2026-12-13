@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02 - Transiciones (transition)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Transiciones (transition)</h1>
+  <p>La transición siempre se declara en el estado base, nunca en el <code>:hover</code>. Pasá el mouse por cada caja.</p>
+
+  <h2>El botón mágico</h2>
+  <button class="boton-magico">Hover acá</button>
+
+  <h2>transition-property: all vs una propiedad puntual</h2>
+  <div class="fila">
+    <div class="caja caja-all">all</div>
+    <div class="caja caja-width">width</div>
+  </div>
+
+  <h2>transition-duration y transition-delay</h2>
+  <div class="fila">
+    <div class="caja caja-duracion">duración 3s</div>
+    <div class="caja caja-delay">delay 1s</div>
+  </div>
+
+  <h2>Curvas de velocidad (transition-timing-function)</h2>
+  <p>Las cuatro tardan lo mismo (1.5s), pero se sienten distinto:</p>
+  <div class="fila">
+    <div class="caja caja-linear">linear</div>
+    <div class="caja caja-ease">ease</div>
+    <div class="caja caja-ease-in">ease-in</div>
+    <div class="caja caja-ease-out">ease-out</div>
+    <div class="caja caja-ease-in-out">ease-in-out</div>
+  </div>
+
+</body>
+</html>

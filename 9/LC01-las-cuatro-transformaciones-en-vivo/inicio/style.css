@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 1.5rem;
+}
+
+h1 {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.fila {
+    display: flex;
+    gap: 2.5rem;
+}
+
+/* El borde punteado marca el espacio original: la transformación no lo mueve */
+.celda {
+    width: 100px;
+    height: 100px;
+    border: 2px dashed #999;
+}
+
+.caja {
+    width: 100%;
+    height: 100%;
+    background-color: royalblue;
+    color: white;
+    font-size: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* translate: mueve la caja de su lugar */
+/* TODO (Live Coding): Elevá la caja 20px hacia arriba con translateY */
+
+/* scale: la agranda o la achica */
+/* TODO (Live Coding): Agrandá la caja un 30% con scale */
+
+/* rotate: la gira */
+/* TODO (Live Coding): Girá la caja 25 grados con rotate */
+
+/* skew: la deforma como si la empujaras de costado */
+/* TODO (Live Coding): Deformá la caja 15 grados con skew */

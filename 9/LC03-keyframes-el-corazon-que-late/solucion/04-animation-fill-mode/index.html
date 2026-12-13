@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04 - animation-fill-mode</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <p class="volver-indice"><a href="../index.html">&larr; Volver al índice</a></p>
+  <h1>animation-fill-mode: Estados de Llegada</h1>
+  <p>Por defecto, al terminar la animación el elemento vuelve de golpe a su estilo original. Pasá el mouse por cada caja y esperá los 2 segundos completos.</p>
+
+  <h2>Sin fill-mode (por defecto)</h2>
+  <div class="caja fill-none">none</div>
+
+  <h2>forwards</h2>
+  <p>Se queda con el estilo del último fotograma (100%) para siempre.</p>
+  <div class="caja fill-forwards">forwards</div>
+
+  <h2>backwards</h2>
+  <p>Aplica el estilo del primer fotograma (0%) desde que arranca el delay, antes de que empiece la animación en sí.</p>
+  <div class="caja fill-backwards">backwards</div>
+
+  <h2>both</h2>
+  <p>Combina las dos anteriores.</p>
+  <div class="caja fill-both">both</div>
+
+</body>
+</html>

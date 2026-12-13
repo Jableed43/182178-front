@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio de Clase - La galería interactiva y el cargador</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>📝 Ejercicio de Clase</h1>
+
+  <section class="consigna">
+    <h2>Consigna</h2>
+    <ol>
+      <li><strong>Tarjetas flotantes.</strong> Las tres <code>.tarjeta</code> van una al lado de la
+        otra, con Flexbox y <code>gap</code>.</li>
+      <li><strong>Efecto ascensor.</strong> Al hacer <code>:hover</code>, cada tarjeta se eleva con
+        <code>transform: translateY</code> y proyecta una sombra más profunda con
+        <code>box-shadow</code>. Todo suave gracias a <code>transition</code> <em>en su estado
+        base</em>, nunca en el hover.</li>
+      <li><strong>El cargador infinito.</strong> <code>.spinner</code> es un círculo con borde grueso
+        y <code>border-top-color</code> de otro color. Aplicale un <code>@keyframes</code> que lo
+        gire de <code>rotate(0deg)</code> a <code>rotate(360deg)</code>, <code>linear</code> e
+        <code>infinite</code>.</li>
+      <li><strong>Desafío.</strong> El botón de compra late solo: un <code>@keyframes pulse</code>
+        que al 50% lo escale a <code>scale(1.08)</code> y expanda la sombra hasta desvanecerla, de
+        1.5s, <code>ease-in-out</code> e <code>infinite</code>. Con <code>:hover</code> se pausa con
+        <code>animation-play-state: paused</code> para poder hacer clic cómodo.</li>
+    </ol>
+    <p class="aviso"><strong>Sobre el punto 4:</strong> no alcanza con cambiar el color de la sombra.
+      Hay que animar a la vez el <em>spread</em> del <code>box-shadow</code> (el tercer valor) y su
+      transparencia, para que la sombra nazca pegada al botón y termine como un anillo expandido y
+      desvanecido.</p>
+    <p class="aviso"><strong>Sobre los keyframes:</strong> si no definís <code>0%</code> ni
+      <code>100%</code>, CSS los completa solo con el estilo base del elemento. Acá se dejan
+      explícitos para que se vea claro el antes y el después.</p>
+  </section>
+
+  <h2>1 y 2 · Tarjetas flotantes con efecto ascensor</h2>
+  <div class="galeria">
+    <div class="tarjeta">Tarjeta 1</div>
+    <div class="tarjeta">Tarjeta 2</div>
+    <div class="tarjeta">Tarjeta 3</div>
+  </div>
+
+  <h2>3 · Cargador infinito</h2>
+  <div class="spinner"></div>
+
+  <h2>4 · Desafío: el botón que late</h2>
+  <button class="cta-button">Comprar ahora</button>
+
+</body>
+
+</html>

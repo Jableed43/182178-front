@@ -1,0 +1,39 @@
+/* ============================================
+   04 - ANIMATION-FILL-MODE
+   none, forwards, backwards, both
+   ============================================ */
+
+body {
+  font-family: sans-serif;
+  padding: 2rem;
+}
+
+.caja {
+  width: 140px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+  background-color: tomato;
+  transform: scale(0.5);
+  margin-bottom: 2rem;
+}
+
+@keyframes crecer {
+  from { transform: scale(0.5); background-color: tomato; }
+  to   { transform: scale(1.5); background-color: #2ecc71; }
+}
+
+/* TODO (Live Coding): Los cuatro fill-mode sobre la misma animacion crecer 2s ease-in-out: sin nada, forwards, con 1s de delay backwards, y con 1s de delay both */
+
+.volver-indice {
+  margin-bottom: 1rem;
+}
+
+.volver-indice a {
+  color: #2c3e50;
+  font-size: 0.9rem;
+}
