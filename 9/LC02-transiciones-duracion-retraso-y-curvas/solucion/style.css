@@ -49,7 +49,7 @@ body {
 
 /* ---- transition-property: "all" suaviza todo ---- */
 .caja-all {
-  transition: all 0.4s ease;
+  transition: all 1s ease;
 }
 
 .caja-all:hover {
@@ -59,7 +59,7 @@ body {
 
 /* "width" solo suaviza el ancho, aunque cambien otras cosas */
 .caja-width {
-  transition: width 0.4s ease;
+  transition: width 1s ease;
 }
 
 .caja-width:hover {
