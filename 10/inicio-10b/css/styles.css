@@ -1,0 +1,11 @@
+/* ==========================================================================
+   PUNTO DE ENTRADA ÚNICO
+   Las cuatro páginas linkean SOLO este archivo.
+   @import va siempre primero, antes que cualquier otra regla, o se ignora.
+   general.css va primero de todos: ahí viven las variables que usan los demás.
+   ========================================================================== */
+@import url('general.css');
+@import url('pages/hero.css');
+@import url('pages/cards.css');
+@import url('pages/gallery.css');
+@import url('pages/contact.css');
