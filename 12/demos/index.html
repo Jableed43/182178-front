@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clase 12 — Variables, tipos y operadores</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      max-width: 680px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+      line-height: 1.6;
+      color: #222;
+    }
+    kbd { background:#eee; border:1px solid #ccc; border-radius:4px; padding:2px 6px; font-size:.9em; }
+    code { background:#f4f4f4; padding:2px 5px; border-radius:4px; }
+    li { margin-bottom: .3rem; }
+  </style>
+</head>
+<body>
+  <h1>Variables, tipos y operadores</h1>
+  <p>
+    Esta página no muestra nada: todo se imprime en la consola.
+    Abrila con <kbd>F12</kbd> → pestaña <strong>Console</strong>.
+  </p>
+
+  <p>Se cargan, en este orden:</p>
+  <ol>
+    <li><code>index.js</code> — el "Hola mundo"</li>
+    <li><code>variables/variables.js</code> — var, let, const y scope</li>
+    <li><code>tipos/index.js</code> — los tipos de datos</li>
+    <li><code>variables/operadoresAritmeticos.js</code> — suma, módulo y potencia</li>
+    <li><code>variables/operadoresLogicos.js</code> — <code>==</code> contra <code>===</code></li>
+  </ol>
+
+  <p>
+    No hace falta instalar nada: <strong>no se usa Node</strong>.
+    Clic derecho sobre este archivo → <em>Open with Live Server</em>.
+  </p>
+
+  <script>console.log("=== 1. Hola mundo ===");</script>
+  <script src="index.js"></script>
+
+  <script>console.log("=== 2. var, let y const ===");</script>
+  <script src="./variables/variables.js"></script>
+
+  <script>console.log("=== 3. Tipos de datos ===");</script>
+  <script src="./tipos/index.js"></script>
+
+  <script>console.log("=== 4. Operadores aritméticos ===");</script>
+  <script src="./variables/operadoresAritmeticos.js"></script>
+
+  <script>console.log("=== 5. Comparación: == contra === ===");</script>
+  <script src="./variables/operadoresLogicos.js"></script>
+</body>
+</html>
