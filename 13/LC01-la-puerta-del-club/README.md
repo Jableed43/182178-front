@@ -8,7 +8,7 @@ Tomar decisiones con `if/else`, `||` y `switch`, y repetir tareas con `for`, `wh
 
 ## Pasos
 
-1. Abrí `puerta-del-club.js` y corrélo con `node puerta-del-club.js`.
+1. Abrí `index.html` con Live Server y la consola con `F12`. El código está en `puerta-del-club.js`.
 2. Escribí el `if/else` de la puerta: pasa quien tiene 18 años o más.
 3. Agregá el `||`: también pasa quien tiene un pase VIP. Probá con `edadUsuario = 15` y los dos valores de `tienePaseVIP`.
 4. Escribí el `switch` de los planes y probá un plan inexistente para ver el `default`.
@@ -16,9 +16,8 @@ Tomar decisiones con `if/else`, `||` y `switch`, y repetir tareas con `for`, `wh
 
 ## Cómo se corre
 
-```bash
-node puerta-del-club.js
-```
+Clic derecho sobre `index.html` -> **Open with Live Server**, y `F12` -> pestaña **Console**.
+No hace falta instalar nada: **no se usa Node**.
 
 ## Qué debería verse
 

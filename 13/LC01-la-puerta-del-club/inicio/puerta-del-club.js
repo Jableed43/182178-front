@@ -1,5 +1,5 @@
 // Live Coding — La puerta del club
-// Ejecutar: node puerta-del-club.js
+// Abri index.html con Live Server y mira la consola (F12).
 
 // 1) if / else if / else: la puerta del club
 let edadUsuario = 15;
