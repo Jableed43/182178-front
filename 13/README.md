@@ -7,7 +7,7 @@ Todo corre en el navegador con Live Server y la consola. No se usa Node.
 
 | Carpeta | Qué es |
 | :--- | :--- |
-| `LC00-pendientes-de-la-12` | lo que quedó de la clase anterior: 4 huecos |
+| `LC00-pendientes-de-la-12` | lo que quedó de la clase anterior: `pendientes.js` + `operadores.js`, 6 huecos |
 | `LC01-la-puerta-del-club` | el Live Coding de hoy: 4 huecos |
 
 En cada una: `inicio/` con los `TODO`, `solucion/` para comparar.
@@ -18,9 +18,12 @@ Clic derecho sobre el `index.html` → **Open with Live Server**, y `F12` → **
 1. **Copiar por valor y copiar por referencia.** Un número se copia entero; un objeto se
    comparte. Es la trampa más común del lenguaje.
 2. **Template literals.** Backticks y `${ }` en lugar de pegar texto con `+`.
-3. **Operadores.** El módulo `%`, el atajo `+=`, y sobre todo `==` contra `===`.
+3. **Operadores**, en `operadores.js`: aritméticos, el módulo `%`, los atajos `+=` y `++`,
+   comparación (`>`, `===`, `!==`) y los lógicos `&&`, `||`, `!`.
 
-El `===` no es un detalle: hoy todas las condiciones se escriben con él.
+El `===` y los lógicos no son un detalle: hoy **todas** las condiciones se escriben con ellos.
+Dos para tener a mano: `"5" + "3"` da `"53"`, no 8; y `10 % 2 === 0` es la forma de preguntar
+si un número es par, que es justo lo que hace el `continue` del Live Coding.
 
 ## Las ideas de hoy
 
