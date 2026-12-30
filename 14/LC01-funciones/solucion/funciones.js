@@ -1,6 +1,5 @@
-// FUNCIONES
-// Una funcion es un bloque de codigo con nombre, que se escribe UNA vez
-// y se puede ejecutar todas las que haga falta.
+// FUNCIONES - RESUELTO
+
 
 // ============================================================
 // 1) DECLARAR no es EJECUTAR
@@ -19,8 +18,8 @@ saludar()
 // 2) PARAMETROS y ARGUMENTOS
 // ============================================================
 
-// El parametro es el nombre que usa la funcion adentro: es una variable vacia.
-// El argumento es el valor concreto que le pasamos al llamarla.
+// Parametro: el nombre que usa la funcion adentro.
+// Argumento: el valor concreto que le pasamos al llamarla.
 
 function saludarA(nombre) {
     console.log("Hola " + nombre)
@@ -31,7 +30,7 @@ saludarA("Mateo")
 
 
 // ============================================================
-// 3) RETURN - la funcion devuelve un valor
+// 3) RETURN - devolver un valor
 // ============================================================
 
 // console.log MUESTRA. return DEVUELVE, para poder usarlo despues.
@@ -48,11 +47,10 @@ function sumar(a, b) {
 }
 
 const resultado = sumar(2, 3)
-console.log("con return:", resultado)      // 5
+console.log("con return:", resultado)           // 5
 console.log("y lo puedo usar:", resultado * 10) // 50
 
-
-// Ojo: despues de un return no se ejecuta nada mas. Es el freno de mano.
+// Despues de un return no se ejecuta nada mas. Es el freno de mano.
 function conFreno() {
     return "primero"
     console.log("esto no se ejecuta nunca")
@@ -76,11 +74,11 @@ console.log("afuera:", fruta) // manzana: la de adentro no existe aca
 
 
 // ============================================================
-// 5) PARAMETROS POR DEFECTO - el plan B
+// 5) PARAMETROS POR DEFECTO
 // ============================================================
 
 // Si no se pasa el argumento, el parametro queda undefined.
-// Se le puede dar un valor por defecto con un =.
+
 function saludarCon(nombre = "invitado") {
     console.log("Bienvenido, " + nombre)
 }
@@ -90,7 +88,7 @@ saludarCon()            // Bienvenido, invitado
 
 
 // ============================================================
-// 6) ARROW FUNCTIONS - la misma funcion, mas corta
+// 6) ARROW FUNCTIONS
 // ============================================================
 
 // La forma tradicional
@@ -108,7 +106,7 @@ const doblarCorta = (numero) => numero * 2
 
 console.log(doblarTradicional(5), doblarFlecha(5), doblarCorta(5)) // 10 10 10
 
-// La trampa: si ponés llaves, el return es OBLIGATORIO
+// La trampa: si pones llaves, el return es OBLIGATORIO
 const doblarRota = (numero) => { numero * 2 }
 console.log("con llaves y sin return:", doblarRota(5)) // undefined
 
@@ -126,5 +124,3 @@ function procesar(numero, queHacer) {
 }
 
 procesar(21, doblarCorta) // 42
-// Sin parentesis: le paso la funcion. Con parentesis la ejecutaria yo.
-

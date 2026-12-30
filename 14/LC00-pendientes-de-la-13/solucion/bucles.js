@@ -1,27 +1,27 @@
-// BUCLES, completo - RESUELTO
-// En la clase 13 vimos el for por arriba. Lo repasamos y seguimos con el resto.
+// BUCLES - RESUELTO
+
+const nombres = ["Sofia", "Mateo", "Valentina", "Lucas"]
+
+const usuarios = ["Sofia", "Mateo", "BLOQUEADO", "Valentina", "Lucas"]
+
 
 // ============================================================
-// 0) FOR - repaso: las tres partes
+// 1) FOR - las tres partes
 // ============================================================
 
 // for (inicio ; condicion ; paso)
 //      |         |           |
-//      |         |           +-- que pasa al final de CADA vuelta
+//      |         |           +-- al final de CADA vuelta
 //      |         +-- mientras sea true, sigue
-//      +-- se ejecuta UNA sola vez, al principio
+//      +-- UNA sola vez, al principio
 
 for (let i = 0; i < 3; i++) {
     console.log("vuelta", i) // 0, 1, 2
 }
+// Arranca en 0 y la condicion es < 3: 3 vueltas, la ultima es la 2.
+// Con <= 3 son 4 vueltas. Ese es el error de "una vuelta de mas".
 
-// Arranca en 0 y la condicion es < 3: por eso son 3 vueltas y la ultima es la 2.
-// Si usas <= 3 son 4 vueltas. Ese es el error de "una vuelta de mas".
-
-const nombres = ["Sofia", "Mateo", "Valentina", "Lucas"]
-
-// Para recorrer un array, el limite es .length
-// El ultimo indice es length - 1: por eso la condicion va con <, no con <=
+// El ultimo indice es length - 1: por eso va con <, no con <=
 for (let i = 0; i < nombres.length; i++) {
     console.log(i, nombres[i])
 }
@@ -29,15 +29,14 @@ for (let i = 0; i < nombres.length; i++) {
 for (let i = nombres.length - 1; i >= 0; i--) {
     console.log("al reves:", nombres[i])
 }
-// Arranca en length - 1 (el ultimo indice), baja con i-- y para en 0.
 
 
 // ============================================================
-// 1) WHILE - "mientras se cumpla, segui"
+// 2) WHILE - mientras se cumpla, segui
 // ============================================================
 
 // El for se usa cuando sabes CUANTAS vueltas son.
-// El while, cuando no lo sabes: depende de algo que cambia adentro.
+// El while, cuando depende de algo que cambia adentro.
 
 let intentos = 0
 let accesoConcedido = false
@@ -52,17 +51,13 @@ while (!accesoConcedido) {
 console.log("Acceso concedido en el intento", intentos)
 
 
-// OJO: si adentro no cambia nada, la condicion nunca se vuelve falsa
-// y se cuelga la pestaña. Eso es un bucle infinito.
-
-
 // ============================================================
-// 2) DO...WHILE - igual, pero corre al menos una vez
+// 3) DO...WHILE - corre al menos una vez
 // ============================================================
 
 // La diferencia es DONDE esta la condicion.
-// En el while esta arriba: si arranca falsa, no entra nunca.
-// En el do...while esta abajo: el cuerpo ya se ejecuto.
+// while: arriba. Si arranca falsa, no entra nunca.
+// do...while: abajo. El cuerpo ya se ejecuto.
 
 let numero = 100
 
@@ -76,13 +71,9 @@ do {
 
 
 // ============================================================
-// 3) BREAK - salir del bucle
+// 4) BREAK - salir del bucle
 // ============================================================
 
-const usuarios = ["Sofia", "Mateo", "BLOQUEADO", "Valentina", "Lucas"]
-
-// Recorremos hasta encontrar un usuario bloqueado. Cuando aparece, se corta:
-// no tiene sentido seguir procesando.
 for (let i = 0; i < usuarios.length; i++) {
     if (usuarios[i] === "BLOQUEADO") {
         console.log("Sistema detenido en el indice:", i)
@@ -93,28 +84,26 @@ for (let i = 0; i < usuarios.length; i++) {
 
 
 // ============================================================
-// 4) CONTINUE - saltear UNA vuelta y seguir
+// 5) CONTINUE - saltear una vuelta
 // ============================================================
 
 // break corta el bucle entero. continue solo saltea esta vuelta.
-// Clasico: imprimir solo los impares del 1 al 10.
 // Un numero es par si el resto de dividirlo por 2 es 0.
+
 for (let n = 1; n <= 10; n++) {
     if (n % 2 === 0) {
-        continue // saltea SOLO esta vuelta y sigue con la siguiente
+        continue // saltea SOLO esta vuelta y sigue
     }
     console.log("impar:", n)
 }
 
 
 // ============================================================
-// 5) EL BUCLE QUE MAS VAS A USAR: for...of
+// 6) FOR...OF - el atajo cuando no te importa el indice
 // ============================================================
 
-// Cuando NO te importa el indice y solo queres los valores, hay un atajo.
-// Es el mismo for de arriba, sin i, sin length y sin [i].
+// El mismo for, sin i, sin length y sin [i].
 for (const nombre of nombres) {
     console.log("for...of:", nombre)
 }
-
 // Si necesitas el indice, volves al for clasico.

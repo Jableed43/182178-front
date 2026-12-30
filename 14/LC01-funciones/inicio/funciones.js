@@ -1,113 +1,70 @@
 // FUNCIONES
-// Una funcion es un bloque de codigo con nombre, que se escribe UNA vez
-// y se puede ejecutar todas las que haga falta.
+// Un bloque de codigo con nombre, que se escribe UNA vez y se ejecuta todas
+// las que haga falta.
+
 
 // ============================================================
 // 1) DECLARAR no es EJECUTAR
 // ============================================================
 
-// Esto es el plano de la casa. Escribirlo no construye nada.
-function saludar() {
-    console.log("Hola comision")
-}
+// TODO: declarar saludar() y ver que sola no hace nada
 
-// Hasta que no la llamamos con los parentesis, no pasa nada.
-saludar()
+// TODO: llamarla
 
 
 // ============================================================
 // 2) PARAMETROS y ARGUMENTOS
 // ============================================================
 
-// El parametro es el nombre que usa la funcion adentro: es una variable vacia.
-// El argumento es el valor concreto que le pasamos al llamarla.
+// Parametro: el nombre que usa la funcion adentro.
+// Argumento: el valor concreto que le pasamos al llamarla.
 
-// TODO (Live Coding): escribir saludarA(nombre) y llamarla con dos nombres distintos
+// TODO: saludarA(nombre), llamarla con dos nombres distintos
 
 
 // ============================================================
-// 3) RETURN - la funcion devuelve un valor
+// 3) RETURN - devolver un valor
 // ============================================================
 
 // console.log MUESTRA. return DEVUELVE, para poder usarlo despues.
 
-function sumarMal(a, b) {
-    console.log(a + b) // muestra, pero no devuelve nada
-}
+// TODO: una funcion sin return, y ver que devuelve undefined
 
-const resultadoMal = sumarMal(2, 3)
-console.log("sin return:", resultadoMal) // undefined
+// TODO: sumar(a, b) con return, guardar el resultado y usarlo en una cuenta
 
-// TODO (Live Coding): escribir sumar(a, b) con return, guardar el resultado y usarlo en una cuenta
-
-
-// Ojo: despues de un return no se ejecuta nada mas. Es el freno de mano.
-function conFreno() {
-    return "primero"
-    console.log("esto no se ejecuta nunca")
-}
-console.log(conFreno())
+// TODO: escribir codigo debajo de un return y ver que no se ejecuta
 
 
 // ============================================================
 // 4) SCOPE - donde vive cada variable
 // ============================================================
 
-let fruta = "manzana" // global: la ve todo el archivo
-
-function mostrarFruta() {
-    let fruta = "mandarina" // local: vive solo adentro
-    console.log("adentro:", fruta)
-}
-
-mostrarFruta()
-console.log("afuera:", fruta) // manzana: la de adentro no existe aca
+// TODO: una variable global y una local con el mismo nombre
 
 
 // ============================================================
-// 5) PARAMETROS POR DEFECTO - el plan B
+// 5) PARAMETROS POR DEFECTO
 // ============================================================
 
-// Si no se pasa el argumento, el parametro queda undefined.
-// Se le puede dar un valor por defecto con un =.
-// TODO (Live Coding): escribir saludarCon(nombre = "invitado") y llamarla sin argumentos
+// TODO: saludarCon(nombre = "invitado"), llamarla con y sin argumento
 
 
 // ============================================================
-// 6) ARROW FUNCTIONS - la misma funcion, mas corta
+// 6) ARROW FUNCTIONS
 // ============================================================
 
-// La forma tradicional
-function doblarTradicional(numero) {
-    return numero * 2
-}
+// TODO: la misma funcion en tres formas: tradicional, flecha con return,
+// y flecha de una linea
 
-// La misma, guardada en una constante y con flecha
-const doblarFlecha = (numero) => {
-    return numero * 2
-}
-
-// Y con return implicito: sin llaves, devuelve sola
-const doblarCorta = (numero) => numero * 2
-
-console.log(doblarTradicional(5), doblarFlecha(5), doblarCorta(5)) // 10 10 10
-
-// La trampa: si ponés llaves, el return es OBLIGATORIO
-const doblarRota = (numero) => { numero * 2 }
-console.log("con llaves y sin return:", doblarRota(5)) // undefined
+// TODO: la trampa: flecha con llaves y sin return
 
 
 // ============================================================
 // 7) CALLBACKS - pasar una funcion como dato
 // ============================================================
 
-// Una funcion puede recibir OTRA funcion como argumento.
 // Se pasa SIN parentesis: con parentesis la estariamos ejecutando.
 
-function procesar(numero, queHacer) {
-    const resultado = queHacer(numero)
-    console.log("resultado:", resultado)
-}
+// TODO: procesar(numero, queHacer) que ejecute el callback
 
-// TODO (Live Coding): llamar a procesar pasandole doblarCorta como callback
-
+// TODO: llamarla pasandole una funcion
