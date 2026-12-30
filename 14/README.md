@@ -11,7 +11,7 @@ Todo corre en el navegador con Live Server y la consola. No se usa Node.
 | `LC00-pendientes-de-la-13` | bucles completos y valor-vs-referencia: 12 huecos |
 | `LC01-funciones` | el Live Coding de funciones: 12 huecos |
 | `demos/` | los 12 archivos de referencia, corren todos juntos |
-| `ejercicios-metodos/` | **10 ejercicios cortos** de los metodos que quedaron sin ver |
+| `ejercicios/` | **10 ejercicios cortos** para practicar lo que vimos |
 
 En cada LC: `inicio/` con los `TODO`, `solucion/` para comparar.
 Clic derecho sobre el `index.html` → **Open with Live Server**, y `F12` → **Console**.
